@@ -1,0 +1,1 @@
+const ReportesPage = { render() { return '<div class="page-header"><h1 class="page-title">Reportes</h1></div><div class="card"><div class="card-body"><p>Funcionalidad en desarrollo</p></div></div>'; }, init() {} };

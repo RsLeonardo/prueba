@@ -1,0 +1,1 @@
+const MisPagosPage = { render() { return '<div class="page-header"><h1 class="page-title">Mis Pagos</h1></div><div class="card"><div-class="card-body"><p>Funcionalidad en desarrollo</p></div></div>'; }, init() {} };
